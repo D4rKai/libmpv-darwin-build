@@ -166,6 +166,24 @@ audio_default_options = [
     # filters
     '--enable-filter=overlay',
     '--enable-filter=equalizer',
+    # ATLAS PRO ONE: LGPL audio filters for mpv af=lavfi=[...] (sound shaping)
+    '--enable-filter=acompressor',
+    '--enable-filter=alimiter',
+    '--enable-filter=pan',
+    '--enable-filter=volume',
+    '--enable-filter=aresample',
+    '--enable-filter=aformat',
+    '--enable-filter=anull',
+    '--enable-filter=asplit',
+    '--enable-filter=amix',
+    '--enable-filter=highpass',
+    '--enable-filter=lowpass',
+    '--enable-filter=bandpass',
+    '--enable-filter=astats',
+    '--enable-filter=ametadata',
+    '--enable-filter=ebur128',
+    '--enable-filter=silencedetect',
+    '--enable-filter=dynaudnorm',
 ]
 
 # https://github.com/media-kit/libmpv-android-video-build/blob/7353af784df9bab3256acd8d90f208024d16ab96/buildscripts/flavors/default.sh
@@ -271,6 +289,24 @@ audio_full_options = [
     # filters
     '--enable-filter=overlay',
     '--enable-filter=equalizer',
+    # ATLAS PRO ONE: LGPL audio filters for mpv af=lavfi=[...] (sound shaping)
+    '--enable-filter=acompressor',
+    '--enable-filter=alimiter',
+    '--enable-filter=pan',
+    '--enable-filter=volume',
+    '--enable-filter=aresample',
+    '--enable-filter=aformat',
+    '--enable-filter=anull',
+    '--enable-filter=asplit',
+    '--enable-filter=amix',
+    '--enable-filter=highpass',
+    '--enable-filter=lowpass',
+    '--enable-filter=bandpass',
+    '--enable-filter=astats',
+    '--enable-filter=ametadata',
+    '--enable-filter=ebur128',
+    '--enable-filter=silencedetect',
+    '--enable-filter=dynaudnorm',
 
     # TODO: `media_kit` checks the presence of the h264 decoder to determine if
     # `ffmpeg` is an audio or video variant, so we disable it for the audio
