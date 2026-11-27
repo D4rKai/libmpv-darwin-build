@@ -228,6 +228,16 @@ video_default_options = [
     '--enable-decoder=vplayer',
     '--enable-decoder=webvtt',
     '--enable-decoder=movtext',
+    # ATLAS PRO ONE (af2): picture and text subtitle decoders (LGPL)
+    '--enable-decoder=pgssub',
+    '--enable-decoder=xsub',
+    '--enable-decoder=microdvd',
+    '--enable-decoder=mpl2',
+    '--enable-decoder=sami',
+    '--enable-decoder=realtext',
+    '--enable-decoder=jacosub',
+    '--enable-decoder=pjs',
+    '--enable-decoder=ccaption',
 
     # parsers
     '--enable-parser=h263',
@@ -236,6 +246,9 @@ video_default_options = [
     # '--enable-parser=mpeg4', # WARNING: Option --enable-parser=mpeg4 did not match anything
     '--enable-parser=mpeg4video',
     '--enable-parser=mpegvideo',
+    # ATLAS PRO ONE (af2): DVB and DVD subtitle parsers
+    '--enable-parser=dvbsub',
+    '--enable-parser=dvdsub',
 
     # demuxers
     '--enable-demuxer=concat',
@@ -267,6 +280,9 @@ video_default_options = [
     '--enable-demuxer=subviewer',
     '--enable-demuxer=subviewer1',
     '--enable-demuxer=vplayer',
+    # ATLAS PRO ONE (af2): PGS .sup and VobSub .idx/.sub files
+    '--enable-demuxer=sup',
+    '--enable-demuxer=vobsub',
 
     # hwaccels
     '--enable-hwaccel=h263_videotoolbox',
